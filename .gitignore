@@ -1,0 +1,66 @@
+# ============================================================
+# .NET / ASP.NET Core
+# ============================================================
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Published output
+publish/
+out/
+
+# Entity Framework migrations snapshot cache
+*.Designer.cs
+
+# Secrets & config overrides
+appsettings.Development.json
+appsettings.Production.json
+appsettings.Staging.json
+secrets.json
+*.pfx
+*.p12
+
+# ============================================================
+# Node / Next.js
+# ============================================================
+node_modules/
+.next/
+.nuxt/
+dist/
+.cache/
+*.tsbuildinfo
+next-env.d.ts
+
+# Env files (contain secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ============================================================
+# Media / uploads
+# ============================================================
+wwwroot/media/
+
+# ============================================================
+# OS
+# ============================================================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================================================
+# Editors & IDEs
+# ============================================================
+.idea/
+.vscode/
+*.swp
+*.swo

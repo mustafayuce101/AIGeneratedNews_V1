@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/NewsPlatform.AIAgent/NewsPlatform.AIAgent.csproj" />
+    <Project Path="src/NewsPlatform.API/NewsPlatform.API.csproj" />
+    <Project Path="src/NewsPlatform.Application/NewsPlatform.Application.csproj" />
+    <Project Path="src/NewsPlatform.Domain/NewsPlatform.Domain.csproj" />
+    <Project Path="src/NewsPlatform.Infrastructure/NewsPlatform.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/NewsPlatform.Application.Tests/NewsPlatform.Application.Tests.csproj" />
+    <Project Path="tests/NewsPlatform.Domain.Tests/NewsPlatform.Domain.Tests.csproj" />
+    <Project Path="tests/NewsPlatform.Infrastructure.Tests/NewsPlatform.Infrastructure.Tests.csproj" />
+  </Folder>
+</Solution>
